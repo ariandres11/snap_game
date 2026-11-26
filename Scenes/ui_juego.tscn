@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://dxlcu863nmsnd"]
 
+[ext_resource type="Script" uid="uid://dstf13du0obxe" path="res://Assets/Scripts/ui_manager.gd" id="1_lwksp"]
+[ext_resource type="Texture2D" uid="uid://dwij3bkcvwns0" path="res://Assets/Sprites/triangulo.jpeg" id="1_rrfva"]
+
 [sub_resource type="LabelSettings" id="LabelSettings_cucjr"]
 font_size = 50
 
@@ -11,6 +14,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+script = ExtResource("1_lwksp")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1986815069]
 layout_mode = 1
@@ -43,16 +47,44 @@ label_settings = SubResource("LabelSettings_cucjr")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ColorRect" type="ColorRect" parent="ColorRect2" unique_id=1994624068]
+[node name="TextureRect" type="TextureRect" parent="ColorRect2" unique_id=1927214449]
+custom_minimum_size = Vector2(100, 100)
 layout_mode = 1
 anchors_preset = 6
 anchor_left = 1.0
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -352.0
-offset_top = -35.0
-offset_right = -292.0
-offset_bottom = 25.0
+offset_left = -302.0
+offset_top = -50.0
+offset_right = -202.0
+offset_bottom = 50.0
 grow_horizontal = 0
 grow_vertical = 2
+texture = ExtResource("1_rrfva")
+expand_mode = 1
+
+[node name="PanelGanaste" type="ColorRect" parent="." unique_id=1527795816]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.5413585, 0.72519827, 0.18715352, 1)
+
+[node name="Label" type="Label" parent="PanelGanaste" unique_id=429607336]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "GANASTE"
+horizontal_alignment = 1
+vertical_alignment = 1

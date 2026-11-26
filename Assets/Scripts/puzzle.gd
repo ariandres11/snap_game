@@ -2,6 +2,8 @@ extends Node3D
 
 const PUZZLE_PATH: String = "res://Assets/Puzzles/"
 
+signal completado
+
 @export var nombre_puzzle: String 
 @export var margen_error: float = 0.3
 @export var drag_manager: Node
@@ -66,6 +68,7 @@ func _calcular_distancias(piezas: Array[CharacterBody3D]) -> Array[float]:
 
 func _on_drag_manager_arrastre_finalizado(_pieza: CharacterBody3D) -> void:
 	if _chequear_distancias():
+		completado.emit()
 		print("[OK] ¡Ganaste! El rompecabezas está armado correctamente.")
 		
 	
