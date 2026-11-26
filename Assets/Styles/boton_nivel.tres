@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxFlat" format=3 uid="uid://cxvux46heinen"]
+
+[resource]
+bg_color = Color(0.67044914, 0.6072452, 0.14251652, 1)
+border_width_bottom = 10
+border_color = Color(0.44457993, 0.4002328, 0.14085665, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
