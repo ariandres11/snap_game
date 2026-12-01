@@ -67,6 +67,8 @@ func _calcular_distancias(piezas: Array[CharacterBody3D]) -> Array[float]:
 	return resultado
 
 func _on_drag_manager_arrastre_finalizado(_pieza: CharacterBody3D) -> void:
+	var dists := _calcular_distancias(_piezas)
+	print("Distancias entre orígenes: ", dists)
 	if _chequear_distancias():
 		completado.emit()
 		print("[OK] ¡Ganaste! El rompecabezas está armado correctamente.")
@@ -92,6 +94,8 @@ func obtener_datos_convexo(col: CollisionShape3D) -> Dictionary:
 		var centroide := (v0 + v1 + v2) / 3.0
 		
 		var normal := (v2 - v0).cross(v1 - v0).normalized()
+		
+		if abs(normal.z) > 0.5: continue
 		
 		centroides.append(centroide)
 		normales.append(normal)

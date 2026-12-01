@@ -5,6 +5,7 @@
 
 [node name="Pieza" type="CharacterBody3D" unique_id=1951652968]
 axis_lock_linear_z = true
+axis_lock_angular_z = true
 script = ExtResource("1_6yo0i")
 
 [node name="default_cube" parent="." unique_id=937569644 instance=ExtResource("2_6yo0i")]
