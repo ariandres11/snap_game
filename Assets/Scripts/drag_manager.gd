@@ -21,7 +21,7 @@ func _snap_check() -> void:
 	for rc: RayCast3D in arrastrando.get_node("rcs").get_children():
 		if rc.is_colliding():
 			var punto := rc.get_collision_point() - rc.global_position
-			if not arrastrando.test_move(camara.transform, punto):
+			if not arrastrando.test_move(arrastrando.global_transform, punto):
 				arrastrando.get_node("modelo").position = punto
 				return
 	arrastrando.get_node("modelo").position = Vector3.ZERO
@@ -60,9 +60,6 @@ func _unhandled_input(event: InputEvent) -> void:
 			arrastre_finalizado.emit(arrastrando)
 			arrastrando = null
 			
-func rotar_seleccionada_a(angulo_rad: float) -> void:
-	var delta_angulo := angle_difference(seleccionada.rotation.z, angulo_rad)
-	rotar_pieza_sobre_su_centro(seleccionada, delta_angulo)
 
 func rotar_pieza_sobre_su_centro(pieza: CharacterBody3D, delta_rad: float) -> void:
 	var meshes := pieza.find_children("*", "MeshInstance3D", true, false)
@@ -78,6 +75,26 @@ func rotar_pieza_sobre_su_centro(pieza: CharacterBody3D, delta_rad: float) -> vo
 	
 	var centro_global_despues := mesh.to_global(centro_local)
 	pieza.global_position += (centro_global_antes - centro_global_despues)
+
+func rotar_seleccionada_a(angulo_rad: float) -> void:
+	if not is_instance_valid(seleccionada):
+		return
+	var delta_angulo := angle_difference(seleccionada.rotation.z, angulo_rad)
+	if not rotar_y_colisionar(seleccionada, delta_angulo):
+		# Si chocó, devuelve el slider al ángulo en el que quedó frenada la pieza
+		pieza_seleccionada_cambiada.emit(seleccionada)
+
+func rotar_y_colisionar(pieza: CharacterBody3D, delta_rad: float) -> bool:
+	var transform_anterior := pieza.global_transform
+	rotar_pieza_sobre_su_centro(pieza, delta_rad)
+	
+	# safe_margin = 0.0 para no trabar la rotación en sentido contrario tras un toque
+	if pieza.test_move(pieza.global_transform, Vector3.ZERO, null, 0.0):
+		pieza.global_transform = transform_anterior
+		return false
+	
+	return true
+	
 		
 func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool) -> void:
 	if not is_instance_valid(pieza):
