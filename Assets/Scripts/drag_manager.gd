@@ -4,7 +4,8 @@ signal arrastre_finalizado(pieza: CharacterBody3D)
 signal pieza_seleccionada_cambiada(pieza: CharacterBody3D)
 
 @onready var camara: Camera3D = get_viewport().get_camera_3d()
-# La diferencia entre arrastrando y seleccionada es que seleccionada permanece por más de que no se esté arrastrando la pieza
+# La diferencia entre arrastrando y seleccionada es que 
+# seleccionada permanece por más de que no se esté arrastrando la pieza
 var arrastrando: CharacterBody3D = null
 var arrastrando_offset: Vector3
 var seleccionada: CharacterBody3D = null:
@@ -28,15 +29,12 @@ func _snap_check() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion and arrastrando:
-		# Movimiento de drag
 		var m := camara.project_position(event.position, 0) - arrastrando_offset - arrastrando.global_position
 		m.z = 0
 		arrastrando.move_and_collide(m)
 	
-		# Verificacion de snap
 		_snap_check()
 		
-	
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
 		if event.pressed:
 			var mouse : Vector2 = event.position
@@ -60,7 +58,6 @@ func _unhandled_input(event: InputEvent) -> void:
 			arrastre_finalizado.emit(arrastrando)
 			arrastrando = null
 			
-
 func rotar_pieza_sobre_su_centro(pieza: CharacterBody3D, delta_rad: float) -> void:
 	var meshes := pieza.find_children("*", "MeshInstance3D", true, false)
 	if meshes.is_empty():
@@ -88,14 +85,12 @@ func rotar_y_colisionar(pieza: CharacterBody3D, delta_rad: float) -> bool:
 	var transform_anterior := pieza.global_transform
 	rotar_pieza_sobre_su_centro(pieza, delta_rad)
 	
-	# safe_margin = 0.0 para no trabar la rotación en sentido contrario tras un toque
 	if pieza.test_move(pieza.global_transform, Vector3.ZERO, null, 0.0):
 		pieza.global_transform = transform_anterior
 		return false
 	
 	return true
 	
-		
 func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool) -> void:
 	if not is_instance_valid(pieza):
 		return
@@ -118,4 +113,3 @@ func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool) -> void:
 	var color_base: Color = pieza.get_meta("color_original")
 	mat.albedo_color = color_base * Color(1.0, 0.85, 0.3) if aplicar else color_base
 	
-			

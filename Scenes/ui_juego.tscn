@@ -5,9 +5,27 @@
 [ext_resource type="StyleBox" uid="uid://cgpdovmnp0m4s" path="res://boton_rotar.tres" id="2_r6m8r"]
 [ext_resource type="Texture2D" uid="uid://difi8ci1vqbn2" path="res://Assets/Sprites/flecha_rotar_derecha.svg" id="3_owl1d"]
 [ext_resource type="Texture2D" uid="uid://6g6ocrcorvn4" path="res://Assets/Sprites/flecha_rotar_izquierda.svg" id="4_qs188"]
+[ext_resource type="FontFile" uid="uid://dtfmgqucpkvck" path="res://Assets/Fonts/Spicy_Rice/SpicyRice-Regular.ttf" id="5_owl1d"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cucjr"]
 font_size = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s6pog"]
+bg_color = Color(0.38446024, 0.7605981, 0.822011, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0, 0.32941177, 0.4745098, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+corner_detail = 20
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
 
 [node name="UI Juego" type="Control" unique_id=950575125]
 layout_mode = 3
@@ -70,6 +88,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_owl1d")
 text = "FIGURA A ARMAR:"
 label_settings = SubResource("LabelSettings_cucjr")
 horizontal_alignment = 1
@@ -92,31 +111,6 @@ grow_vertical = 2
 texture = ExtResource("1_rrfva")
 expand_mode = 1
 
-[node name="PanelGanaste" type="ColorRect" parent="." unique_id=1527795816]
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-color = Color(0.5413585, 0.72519827, 0.18715352, 1)
-
-[node name="Label" type="Label" parent="PanelGanaste" unique_id=429607336]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 50
-text = "GANASTE"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="VSlider" type="VSlider" parent="." unique_id=1032484776]
 custom_minimum_size = Vector2(50, 100)
 layout_mode = 1
@@ -130,5 +124,56 @@ grow_vertical = 2
 min_value = -180.0
 max_value = 180.0
 step = 0.5
+
+[node name="PanelGanaste" type="ColorRect" parent="." unique_id=1527795816]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0, 0.21960784, 0.3254902, 0.8039216)
+
+[node name="ColorRect" type="ColorRect" parent="PanelGanaste" unique_id=1677524228]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = -225.0
+offset_right = 325.0
+offset_bottom = 225.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.38431373, 0.7607843, 0.8235294, 1)
+
+[node name="Label" type="Label" parent="PanelGanaste/ColorRect" unique_id=429607336]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_owl1d")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_s6pog")
+text = "Lograste completar el nivel!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelGanaste/ColorRect" unique_id=1996491]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
 
 [connection signal="value_changed" from="VSlider" to="." method="_on_v_slider_value_changed"]

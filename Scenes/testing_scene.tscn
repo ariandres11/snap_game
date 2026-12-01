@@ -51,7 +51,7 @@ mesh = SubResource("PlaneMesh_cucjr")
 
 [node name="puzzle" type="Node3D" parent="." unique_id=701901486 node_paths=PackedStringArray("drag_manager")]
 script = ExtResource("3_s6pog")
-nombre_puzzle = "002"
+nombre_puzzle = "001"
 drag_manager = NodePath("../DragManager")
 
 [node name="DragManager" type="Node" parent="." unique_id=490656448]
