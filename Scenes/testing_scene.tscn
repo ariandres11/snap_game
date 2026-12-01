@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://b838nf55h40vm"]
 
+[ext_resource type="Script" uid="uid://cinbc4quex2cy" path="res://Assets/Scripts/nivel.gd" id="1_s6pog"]
 [ext_resource type="Script" uid="uid://cyg4ajrkxqysn" path="res://Assets/Scripts/drag_manager.gd" id="1_ybjcv"]
 [ext_resource type="PackedScene" uid="uid://dxlcu863nmsnd" path="res://Scenes/ui_juego.tscn" id="2_h21bk"]
 [ext_resource type="Script" uid="uid://b4odcfdmu4e4r" path="res://Assets/Scripts/puzzle.gd" id="3_s6pog"]
@@ -17,8 +18,9 @@ size = Vector2(100, 100)
 orientation = 2
 
 [node name="TestingScene" type="Node3D" unique_id=280427229]
+script = ExtResource("1_s6pog")
 
-[node name="UI Juego" parent="." unique_id=950575125 instance=ExtResource("2_h21bk")]
+[node name="JuegoUI" parent="." unique_id=950575125 instance=ExtResource("2_h21bk")]
 
 [node name="Environment" type="Node3D" parent="." unique_id=1830749976]
 
@@ -55,5 +57,5 @@ drag_manager = NodePath("../DragManager")
 [node name="DragManager" type="Node" parent="." unique_id=490656448]
 script = ExtResource("1_ybjcv")
 
-[connection signal="completado" from="puzzle" to="UI Juego" method="_on_puzzle_completado"]
+[connection signal="completado" from="puzzle" to="JuegoUI" method="_on_puzzle_completado"]
 [connection signal="arrastre_finalizado" from="DragManager" to="puzzle" method="_on_drag_manager_arrastre_finalizado"]

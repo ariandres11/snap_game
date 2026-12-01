@@ -1,16 +1,27 @@
 extends Control
 
+signal angulo_slider_cambiado(angulo_rad: float)
 
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
-	pass # Replace with function body.
+	$VSlider.editable = false
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
 
 func _on_puzzle_completado() -> void:
 	$PanelGanaste.show()
-	pass # Replace with function body.
+
+
+func _on_v_slider_value_changed(value: float) -> void:
+	angulo_slider_cambiado.emit(deg_to_rad(value))
+
+func actualizar_slider_desde_pieza(pieza: CharacterBody3D) -> void:
+	if is_instance_valid(pieza):
+		$VSlider.editable = true
+		$VSlider.set_value_no_signal(rad_to_deg(pieza.rotation.z))
+	else:
+		$VSlider.editable = false
+		$VSlider.set_value_no_signal(0.0)

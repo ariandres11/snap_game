@@ -1,12 +1,22 @@
 extends Node
 
 signal arrastre_finalizado(pieza: CharacterBody3D)
+signal pieza_seleccionada_cambiada(pieza: CharacterBody3D)
 
 @onready var camara: Camera3D = get_viewport().get_camera_3d()
-
+# La diferencia entre arrastrando y seleccionada es que seleccionada permanece por más de que no se esté arrastrando la pieza
 var arrastrando: CharacterBody3D = null
 var arrastrando_offset: Vector3
-
+var seleccionada: CharacterBody3D = null:
+	set(nueva_pieza):
+		if seleccionada == nueva_pieza:
+			return
+		_aplicar_highlight(seleccionada, false)
+		seleccionada = nueva_pieza
+		print(seleccionada.name)
+		_aplicar_highlight(seleccionada, true)
+		pieza_seleccionada_cambiada.emit(seleccionada)
+		
 func _snap_check() -> void:
 	for rc: RayCast3D in arrastrando.get_node("rcs").get_children():
 		if rc.is_colliding():
@@ -38,6 +48,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			
 			if res and res.collider is CharacterBody3D:
 				arrastrando = res.collider
+				seleccionada = res.collider
 				arrastrando_offset = res.position - arrastrando.global_position
 				
 		elif arrastrando:
@@ -48,3 +59,46 @@ func _unhandled_input(event: InputEvent) -> void:
 			
 			arrastre_finalizado.emit(arrastrando)
 			arrastrando = null
+			
+func rotar_seleccionada_a(angulo_rad: float) -> void:
+	var delta_angulo := angle_difference(seleccionada.rotation.z, angulo_rad)
+	rotar_pieza_sobre_su_centro(seleccionada, delta_angulo)
+
+func rotar_pieza_sobre_su_centro(pieza: CharacterBody3D, delta_rad: float) -> void:
+	var meshes := pieza.find_children("*", "MeshInstance3D", true, false)
+	if meshes.is_empty():
+		pieza.rotate_z(delta_rad)
+		return
+	
+	var mesh := meshes[0] as MeshInstance3D
+	var centro_local := mesh.get_aabb().get_center()
+	var centro_global_antes := mesh.to_global(centro_local)
+	
+	pieza.rotate_z(delta_rad)
+	
+	var centro_global_despues := mesh.to_global(centro_local)
+	pieza.global_position += (centro_global_antes - centro_global_despues)
+		
+func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool) -> void:
+	if not is_instance_valid(pieza):
+		return
+	var meshes := pieza.find_children("*", "MeshInstance3D", true, false)
+	if meshes.is_empty():
+		return
+	var mesh := meshes[0] as MeshInstance3D
+	
+	var mat := mesh.get_active_material(0) as StandardMaterial3D
+	if not mat:
+		mat = StandardMaterial3D.new()
+		mesh.set_surface_override_material(0, mat)
+	elif mesh.get_surface_override_material(0) == null:
+		mat = mat.duplicate() as StandardMaterial3D
+		mesh.set_surface_override_material(0, mat)
+	
+	if not pieza.has_meta("color_original"):
+		pieza.set_meta("color_original", mat.albedo_color)
+	
+	var color_base: Color = pieza.get_meta("color_original")
+	mat.albedo_color = color_base * Color(1.0, 0.85, 0.3) if aplicar else color_base
+	
+			

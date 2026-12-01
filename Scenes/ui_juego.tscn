@@ -20,6 +20,7 @@ mouse_filter = 2
 script = ExtResource("1_lwksp")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1344863549]
+visible = false
 custom_minimum_size = Vector2(0, 150)
 layout_mode = 1
 anchors_preset = 12
@@ -115,3 +116,19 @@ theme_override_font_sizes/font_size = 50
 text = "GANASTE"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="VSlider" type="VSlider" parent="." unique_id=1032484776]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 170.0
+offset_right = 70.0
+offset_bottom = -98.0
+grow_vertical = 2
+min_value = -180.0
+max_value = 180.0
+step = 0.5
+
+[connection signal="value_changed" from="VSlider" to="." method="_on_v_slider_value_changed"]
