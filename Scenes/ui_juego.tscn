@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dstf13du0obxe" path="res://Assets/Scripts/ui_manager.gd" id="1_lwksp"]
 [ext_resource type="Texture2D" uid="uid://dwij3bkcvwns0" path="res://Assets/Sprites/triangulo.jpeg" id="1_rrfva"]
+[ext_resource type="StyleBox" uid="uid://cgpdovmnp0m4s" path="res://boton_rotar.tres" id="2_r6m8r"]
+[ext_resource type="Texture2D" uid="uid://difi8ci1vqbn2" path="res://Assets/Sprites/flecha_rotar_derecha.svg" id="3_owl1d"]
+[ext_resource type="Texture2D" uid="uid://6g6ocrcorvn4" path="res://Assets/Sprites/flecha_rotar_izquierda.svg" id="4_qs188"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cucjr"]
 font_size = 50
@@ -15,6 +18,30 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_lwksp")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1344863549]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -178.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 800
+alignment = 1
+
+[node name="Boton_der" type="Button" parent="HBoxContainer" unique_id=925657608]
+layout_mode = 2
+theme_override_styles/normal = ExtResource("2_r6m8r")
+icon = ExtResource("3_owl1d")
+
+[node name="Boton_izq" type="Button" parent="HBoxContainer" unique_id=540683330]
+layout_mode = 2
+theme_override_styles/normal = ExtResource("2_r6m8r")
+icon = ExtResource("4_qs188")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1986815069]
 layout_mode = 1
