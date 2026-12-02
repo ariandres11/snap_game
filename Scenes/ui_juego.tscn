@@ -5,17 +5,22 @@
 [ext_resource type="StyleBox" uid="uid://cgpdovmnp0m4s" path="res://boton_rotar.tres" id="2_r6m8r"]
 [ext_resource type="Texture2D" uid="uid://difi8ci1vqbn2" path="res://Assets/Sprites/flecha_rotar_derecha.svg" id="3_owl1d"]
 [ext_resource type="Texture2D" uid="uid://6g6ocrcorvn4" path="res://Assets/Sprites/flecha_rotar_izquierda.svg" id="4_qs188"]
-[ext_resource type="FontFile" uid="uid://dtfmgqucpkvck" path="res://Assets/Fonts/Spicy_Rice/SpicyRice-Regular.ttf" id="5_owl1d"]
+[ext_resource type="FontFile" uid="uid://c2ldvr6ri2na2" path="res://Assets/Fonts/Luckiest_Guy/LuckiestGuy-Regular.ttf" id="5_qs188"]
+[ext_resource type="StyleBox" uid="uid://clcg5j21qxgpg" path="res://boton_final_nivel.tres" id="7_qs188"]
+[ext_resource type="StyleBox" uid="uid://5su2f66i6122" path="res://boton_final_apretado.tres" id="8_f8aht"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cucjr"]
 font_size = 50
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6fj2g"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s6pog"]
-bg_color = Color(0.38446024, 0.7605981, 0.822011, 1)
-border_width_left = 20
-border_width_top = 20
-border_width_right = 20
-border_width_bottom = 20
+bg_color = Color(0.5686275, 0.79607844, 0.29411766, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 10
 border_color = Color(0, 0.32941177, 0.4745098, 1)
 corner_radius_top_left = 20
 corner_radius_top_right = 20
@@ -70,7 +75,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(5.7756904e-07, 0.48748606, 0.69338226, 0.11372549)
+color = Color(0.69944096, 0.071616985, 0.40249807, 0.15686275)
 
 [node name="ColorRect2" type="ColorRect" parent="." unique_id=95844300]
 layout_mode = 1
@@ -79,7 +84,7 @@ anchor_right = 1.0
 offset_bottom = 120.0
 grow_horizontal = 2
 mouse_filter = 2
-color = Color(0, 0.36862746, 0.5294118, 1)
+color = Color(0.019607844, 0.36862746, 0.5294118, 1)
 
 [node name="Label" type="Label" parent="ColorRect2" unique_id=289287804]
 layout_mode = 1
@@ -88,7 +93,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("5_owl1d")
+theme_override_fonts/font = ExtResource("5_qs188")
 text = "FIGURA A ARMAR:"
 label_settings = SubResource("LabelSettings_cucjr")
 horizontal_alignment = 1
@@ -135,9 +140,9 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-color = Color(0.3039357, 0.539676, 0.32570425, 0.8039216)
+color = Color(0.5686275, 0.79607844, 0.29411766, 0.6313726)
 
-[node name="ColorRect" type="ColorRect" parent="PanelGanaste" unique_id=1677524228]
+[node name="Panel" type="Panel" parent="PanelGanaste" unique_id=162826803]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -150,30 +155,95 @@ offset_right = 325.0
 offset_bottom = 225.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.019607844, 0.36862746, 0.5294118, 1)
+theme_override_styles/panel = SubResource("StyleBoxFlat_6fj2g")
 
-[node name="Label" type="Label" parent="PanelGanaste/ColorRect" unique_id=429607336]
+[node name="Label" type="Label" parent="PanelGanaste/Panel" unique_id=429607336]
 layout_mode = 1
-anchors_preset = 10
-anchor_right = 1.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -365.0
+offset_right = 365.0
 offset_bottom = 110.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_owl1d")
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
+theme_override_fonts/font = ExtResource("5_qs188")
 theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_s6pog")
 text = "Lograste completar el nivel!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelGanaste/ColorRect" unique_id=1996491]
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelGanaste/Panel" unique_id=1996491]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -200.0
+offset_bottom = -50.0
 grow_horizontal = 2
 grow_vertical = 0
-alignment = 1
+size_flags_horizontal = 6
+size_flags_vertical = 10
+theme_override_constants/separation = 60
+alignment = 2
+
+[node name="botonJugar" type="Button" parent="PanelGanaste/Panel/HBoxContainer" unique_id=517956516]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5_qs188")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = ExtResource("7_qs188")
+theme_override_styles/normal_mirrored = ExtResource("7_qs188")
+theme_override_styles/pressed = ExtResource("7_qs188")
+theme_override_styles/pressed_mirrored = ExtResource("7_qs188")
+theme_override_styles/hover = ExtResource("8_f8aht")
+theme_override_styles/hover_mirrored = ExtResource("7_qs188")
+theme_override_styles/hover_pressed = ExtResource("7_qs188")
+theme_override_styles/hover_pressed_mirrored = ExtResource("7_qs188")
+theme_override_styles/disabled = ExtResource("7_qs188")
+theme_override_styles/disabled_mirrored = ExtResource("7_qs188")
+theme_override_styles/focus = ExtResource("7_qs188")
+text = "Menú
+"
+
+[node name="Button3" type="Button" parent="PanelGanaste/Panel/HBoxContainer" unique_id=608427770]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5_qs188")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = ExtResource("7_qs188")
+theme_override_styles/normal_mirrored = ExtResource("7_qs188")
+theme_override_styles/pressed = ExtResource("7_qs188")
+theme_override_styles/pressed_mirrored = ExtResource("7_qs188")
+theme_override_styles/hover = ExtResource("8_f8aht")
+theme_override_styles/hover_mirrored = ExtResource("7_qs188")
+theme_override_styles/hover_pressed = ExtResource("7_qs188")
+theme_override_styles/hover_pressed_mirrored = ExtResource("7_qs188")
+theme_override_styles/disabled = ExtResource("7_qs188")
+theme_override_styles/disabled_mirrored = ExtResource("7_qs188")
+theme_override_styles/focus = ExtResource("7_qs188")
+text = "Reiniciar
+"
+
+[node name="Siguiente" type="Button" parent="PanelGanaste/Panel/HBoxContainer" unique_id=1689427871]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5_qs188")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = ExtResource("7_qs188")
+theme_override_styles/normal_mirrored = ExtResource("7_qs188")
+theme_override_styles/pressed = ExtResource("7_qs188")
+theme_override_styles/pressed_mirrored = ExtResource("7_qs188")
+theme_override_styles/hover = ExtResource("8_f8aht")
+theme_override_styles/hover_mirrored = ExtResource("7_qs188")
+theme_override_styles/hover_pressed = ExtResource("7_qs188")
+theme_override_styles/hover_pressed_mirrored = ExtResource("7_qs188")
+theme_override_styles/disabled = ExtResource("7_qs188")
+theme_override_styles/disabled_mirrored = ExtResource("7_qs188")
+theme_override_styles/focus = ExtResource("7_qs188")
+text = "Siguiente
+"
 
 [connection signal="value_changed" from="VSlider" to="." method="_on_v_slider_value_changed"]

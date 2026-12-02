@@ -7,6 +7,15 @@
 [sub_resource type="LabelSettings" id="LabelSettings_cucjr"]
 font_size = 50
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jivad"]
+bg_color = Color(0.4392157, 0.6313726, 0.23137255, 1)
+border_width_bottom = 10
+border_color = Color(0.22829884, 0.3383603, 0.10931068, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [node name="UI_niveles" type="Control" unique_id=950575125]
 layout_mode = 3
 anchors_preset = 15
@@ -43,6 +52,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 text = "NIVELES"
 label_settings = SubResource("LabelSettings_cucjr")
@@ -71,310 +81,550 @@ custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button2" type="Button" parent="GridContainer" unique_id=1727226514]
+[node name="boton_nivel2" type="Button" parent="GridContainer" unique_id=1496980343]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button3" type="Button" parent="GridContainer" unique_id=1396962214]
+[node name="boton_nivel3" type="Button" parent="GridContainer" unique_id=1255605066]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button4" type="Button" parent="GridContainer" unique_id=393372804]
+[node name="boton_nivel4" type="Button" parent="GridContainer" unique_id=580883963]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button5" type="Button" parent="GridContainer" unique_id=2002740852]
+[node name="boton_nivel5" type="Button" parent="GridContainer" unique_id=1182599828]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button6" type="Button" parent="GridContainer" unique_id=1211727041]
+[node name="boton_nivel6" type="Button" parent="GridContainer" unique_id=1677488171]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button7" type="Button" parent="GridContainer" unique_id=2111229458]
+[node name="boton_nivel7" type="Button" parent="GridContainer" unique_id=1734353305]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button8" type="Button" parent="GridContainer" unique_id=1128742483]
+[node name="boton_nivel8" type="Button" parent="GridContainer" unique_id=1496530584]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button9" type="Button" parent="GridContainer" unique_id=1253066246]
+[node name="boton_nivel9" type="Button" parent="GridContainer" unique_id=435448188]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button10" type="Button" parent="GridContainer" unique_id=1919646320]
+[node name="boton_nivel10" type="Button" parent="GridContainer" unique_id=689224645]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button11" type="Button" parent="GridContainer" unique_id=2031479639]
+[node name="boton_nivel11" type="Button" parent="GridContainer" unique_id=158772173]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button12" type="Button" parent="GridContainer" unique_id=41108173]
+[node name="boton_nivel12" type="Button" parent="GridContainer" unique_id=2047802762]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button13" type="Button" parent="GridContainer" unique_id=1671580404]
+[node name="boton_nivel13" type="Button" parent="GridContainer" unique_id=305268575]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button14" type="Button" parent="GridContainer" unique_id=1413212837]
+[node name="boton_nivel14" type="Button" parent="GridContainer" unique_id=1013522688]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button15" type="Button" parent="GridContainer" unique_id=851797456]
+[node name="boton_nivel15" type="Button" parent="GridContainer" unique_id=314598733]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button16" type="Button" parent="GridContainer" unique_id=827288926]
+[node name="boton_nivel16" type="Button" parent="GridContainer" unique_id=1633851935]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button17" type="Button" parent="GridContainer" unique_id=307577009]
+[node name="boton_nivel17" type="Button" parent="GridContainer" unique_id=467096343]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button18" type="Button" parent="GridContainer" unique_id=195951832]
+[node name="boton_nivel18" type="Button" parent="GridContainer" unique_id=18972513]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button19" type="Button" parent="GridContainer" unique_id=664731920]
+[node name="boton_nivel19" type="Button" parent="GridContainer" unique_id=1074355979]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button20" type="Button" parent="GridContainer" unique_id=1990508142]
+[node name="boton_nivel20" type="Button" parent="GridContainer" unique_id=1860200909]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button21" type="Button" parent="GridContainer" unique_id=1445912800]
+[node name="boton_nivel21" type="Button" parent="GridContainer" unique_id=138061223]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button22" type="Button" parent="GridContainer" unique_id=19589113]
+[node name="boton_nivel22" type="Button" parent="GridContainer" unique_id=938215166]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button23" type="Button" parent="GridContainer" unique_id=740774180]
+[node name="boton_nivel23" type="Button" parent="GridContainer" unique_id=1003197062]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
-[node name="Button24" type="Button" parent="GridContainer" unique_id=1355695992]
+[node name="boton_nivel24" type="Button" parent="GridContainer" unique_id=624116805]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_colors/font_color = Color(0.9372549, 0.9490196, 0.94509804, 1)
-theme_override_colors/icon_normal_color = Color(0.8046454, 0.96580654, 0.41018903, 1)
+theme_override_colors/font_color = Color(0.94509804, 0.94509804, 0.94509804, 1)
 theme_override_fonts/font = ExtResource("2_e6wbo")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = ExtResource("2_jivad")
+theme_override_styles/normal_mirrored = ExtResource("2_jivad")
+theme_override_styles/pressed = ExtResource("2_jivad")
+theme_override_styles/pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jivad")
+theme_override_styles/hover_mirrored = ExtResource("2_jivad")
+theme_override_styles/hover_pressed = ExtResource("2_jivad")
+theme_override_styles/hover_pressed_mirrored = ExtResource("2_jivad")
+theme_override_styles/disabled = ExtResource("2_jivad")
+theme_override_styles/disabled_mirrored = ExtResource("2_jivad")
+theme_override_styles/focus = ExtResource("2_jivad")
 text = "NIVEL 
 1"
 
 [connection signal="button_down" from="GridContainer/boton_nivel" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel2" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel3" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel4" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel5" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel6" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel7" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel8" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel9" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel10" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel11" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel12" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel13" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel14" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel15" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel16" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel17" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel18" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel19" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel20" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel21" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel22" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel23" to="." method="_on_boton_nivel_button_down"]
+[connection signal="button_down" from="GridContainer/boton_nivel24" to="." method="_on_boton_nivel_button_down"]
