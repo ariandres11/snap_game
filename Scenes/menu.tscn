@@ -2,9 +2,23 @@
 
 [ext_resource type="Script" uid="uid://ctkfvqo63kp5h" path="res://Assets/Scripts/menu.gd" id="1_158mb"]
 [ext_resource type="Texture2D" uid="uid://bmqqf87tugqdk" path="res://Assets/Sprites/logo_inicial_snap.svg" id="2_xhh6f"]
-[ext_resource type="FontFile" uid="uid://dtfmgqucpkvck" path="res://Assets/Fonts/Spicy_Rice/SpicyRice-Regular.ttf" id="3_wwsa2"]
-[ext_resource type="Texture2D" uid="uid://dvoe6vwr8iu" path="res://Assets/snap_00.svg" id="4_jsrd8"]
+[ext_resource type="FontFile" uid="uid://c2ldvr6ri2na2" path="res://Assets/Fonts/Luckiest_Guy/LuckiestGuy-Regular.ttf" id="3_wwsa2"]
 [ext_resource type="StyleBox" uid="uid://obs6cm1lfgmo" path="res://boton_normal.tres" id="4_wwsa2"]
+[ext_resource type="Texture2D" uid="uid://c6mba685cm4ja" path="res://Assets/Sprites/path6.svg" id="5_jsrd8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wwsa2"]
+bg_color = Color(0.6039216, 0.03529412, 0.34901962, 1)
+border_width_bottom = 10
+border_color = Color(0.4392157, 0.6313726, 0.16862746, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+corner_detail = 10
+expand_margin_left = 10.0
+expand_margin_top = 10.0
+expand_margin_right = 10.0
+expand_margin_bottom = 10.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jsrd8"]
 bg_color = Color(2.5990605e-06, 0.72948515, 0.7294854, 1)
@@ -35,7 +49,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(1.0107458e-06, 0.36765686, 0.5304279, 1)
+color = Color(0.019607844, 0.36862746, 0.5294118, 1)
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=151510386]
 visible = false
@@ -57,10 +71,10 @@ anchor_left = 1.0
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = -379.0
+offset_left = -402.0
 offset_top = -150.0
-offset_right = -79.0
-offset_bottom = 150.0
+offset_right = -52.0
+offset_bottom = 250.0
 grow_horizontal = 0
 grow_vertical = 2
 theme_override_constants/separation = 40
@@ -70,27 +84,54 @@ alignment = 1
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("3_wwsa2")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = ExtResource("4_wwsa2")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_jsrd8")
+theme_override_styles/normal_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/pressed = ExtResource("4_wwsa2")
+theme_override_styles/pressed_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wwsa2")
+theme_override_styles/hover_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/hover_pressed = ExtResource("4_wwsa2")
+theme_override_styles/hover_pressed_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/disabled = ExtResource("4_wwsa2")
+theme_override_styles/disabled_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/focus = ExtResource("4_wwsa2")
 text = "JUGAR"
 
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=2134409507]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("3_wwsa2")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = ExtResource("4_wwsa2")
+theme_override_styles/normal_mirrored = ExtResource("4_wwsa2")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_jsrd8")
+theme_override_styles/pressed_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wwsa2")
+theme_override_styles/hover_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/hover_pressed = ExtResource("4_wwsa2")
+theme_override_styles/hover_pressed_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/disabled = ExtResource("4_wwsa2")
+theme_override_styles/disabled_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/focus = ExtResource("4_wwsa2")
 text = "OPCIONES"
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=339583861]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/font = ExtResource("3_wwsa2")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = ExtResource("4_wwsa2")
+theme_override_styles/normal_mirrored = ExtResource("4_wwsa2")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_jsrd8")
+theme_override_styles/pressed_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wwsa2")
+theme_override_styles/hover_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/hover_pressed = ExtResource("4_wwsa2")
+theme_override_styles/hover_pressed_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/disabled = ExtResource("4_wwsa2")
+theme_override_styles/disabled_mirrored = ExtResource("4_wwsa2")
+theme_override_styles/focus = ExtResource("4_wwsa2")
 text = "SALIR
 "
 
@@ -103,7 +144,7 @@ offset_top = 15.0
 offset_right = -151.0
 offset_bottom = 292.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(9.62615e-08, 0.58386976, 0.5843061, 1)
+theme_override_colors/font_color = Color(0.827451, 0.047058824, 0.48235294, 1)
 theme_override_fonts/font = ExtResource("3_wwsa2")
 theme_override_font_sizes/font_size = 200
 text = "SNAP"
@@ -119,16 +160,18 @@ offset_top = 18.0
 offset_right = -165.0
 offset_bottom = 295.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(0.9882353, 0.8666667, 0.28235295, 1)
+theme_override_colors/font_color = Color(0.5686275, 0.79607844, 0.24313726, 1)
+theme_override_colors/font_outline_color = Color(0.98234254, 0.9823423, 0.9823424, 1)
+theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("3_wwsa2")
 theme_override_font_sizes/font_size = 200
 text = "SNAP"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Snap00" type="Sprite2D" parent="." unique_id=274415519]
-position = Vector2(421.00003, 434)
-scale = Vector2(0.6, 0.6)
-texture = ExtResource("4_jsrd8")
+[node name="Path6" type="Sprite2D" parent="." unique_id=652738235]
+position = Vector2(400, 400)
+scale = Vector2(0.5, 0.513)
+texture = ExtResource("5_jsrd8")
 
 [connection signal="button_down" from="VBoxContainer/botonJugar" to="." method="_on_boton_jugar_button_down"]

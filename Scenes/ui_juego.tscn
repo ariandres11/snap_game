@@ -135,7 +135,7 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-color = Color(0, 0.21960784, 0.3254902, 0.8039216)
+color = Color(0.3039357, 0.539676, 0.32570425, 0.8039216)
 
 [node name="ColorRect" type="ColorRect" parent="PanelGanaste" unique_id=1677524228]
 layout_mode = 1
@@ -150,7 +150,7 @@ offset_right = 325.0
 offset_bottom = 225.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.38431373, 0.7607843, 0.8235294, 1)
+color = Color(0.019607844, 0.36862746, 0.5294118, 1)
 
 [node name="Label" type="Label" parent="PanelGanaste/ColorRect" unique_id=429607336]
 layout_mode = 1
