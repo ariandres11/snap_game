@@ -14,9 +14,10 @@ var seleccionada: CharacterBody3D = null:
 			return
 		_aplicar_highlight(seleccionada, false)
 		seleccionada = nueva_pieza
-		print(seleccionada.name)
-		_aplicar_highlight(seleccionada, true)
+		if is_instance_valid(seleccionada):
+			_aplicar_highlight(seleccionada, true, Paleta.HIGHLIGHT_SELECCION)
 		pieza_seleccionada_cambiada.emit(seleccionada)
+		
 		
 func _snap_check() -> void:
 	for rc: RayCast3D in arrastrando.get_node("rcs").get_children():
@@ -91,7 +92,7 @@ func rotar_y_colisionar(pieza: CharacterBody3D, delta_rad: float) -> bool:
 	
 	return true
 	
-func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool) -> void:
+func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool, color: Color = Paleta.HIGHLIGHT_SELECCION) -> void:
 	if not is_instance_valid(pieza):
 		return
 	var meshes := pieza.find_children("*", "MeshInstance3D", true, false)
@@ -111,5 +112,9 @@ func _aplicar_highlight(pieza: CharacterBody3D, aplicar: bool) -> void:
 		pieza.set_meta("color_original", mat.albedo_color)
 	
 	var color_base: Color = pieza.get_meta("color_original")
-	mat.albedo_color = color_base * Color(1.0, 0.85, 0.3) if aplicar else color_base
+	mat.albedo_color = color_base * color if aplicar else color_base
+	
+func iluminar_victoria(piezas: Array[CharacterBody3D]) -> void:
+	for pieza in piezas:
+		_aplicar_highlight(pieza, true, Paleta.HIGHLIGHT_VICTORIA)
 	

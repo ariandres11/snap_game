@@ -14,7 +14,6 @@ func _process(delta: float) -> void:
 func _on_puzzle_completado() -> void:
 	$PanelGanaste.show()
 
-
 func _on_v_slider_value_changed(value: float) -> void:
 	angulo_slider_cambiado.emit(deg_to_rad(value))
 

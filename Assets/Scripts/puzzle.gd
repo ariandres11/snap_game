@@ -70,9 +70,37 @@ func _on_drag_manager_arrastre_finalizado(_pieza: CharacterBody3D) -> void:
 	var dists := _calcular_distancias(_piezas)
 	print("Distancias entre orígenes: ", dists)
 	if _chequear_distancias():
-		completado.emit()
-		print("[OK] ¡Ganaste! El rompecabezas está armado correctamente.")
+		_armar()
+		# completado.emit()
+		# print("[OK] ¡Ganaste! El rompecabezas está armado correctamente.")
+
+func _armar() -> void:
+	# Limitar el movimiento de piezas
+	if drag_manager and drag_manager.has_method("set_process_input"):
+		drag_manager.set_process_input(false)
+	
+	# Calcular el punto promedio (centroide) donde el jugador armo el puzzle
+	var centro_objetivo := Vector3.ZERO
+	for pieza in _piezas:
+		centro_objetivo += pieza.global_position
+	centro_objetivo /= _piezas.size()
+
+	# Animar todas las piezas hacia ese punto
+	var tween := create_tween().set_parallel(true)
+	tween.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+
+	for pieza in _piezas:
+		pieza.collision_layer = 0
+		pieza.collision_mask = 0
 		
+		tween.tween_property(pieza, "global_position", centro_objetivo, 0.35)
+
+	await tween.finished
+	
+	drag_manager.iluminar_victoria(_piezas)
+	
+	await get_tree().create_timer(3.0).timeout
+	completado.emit()
 	
 func obtener_datos_convexo(col: CollisionShape3D) -> Dictionary:
 	if not col or not col.shape is ConvexPolygonShape3D:
